@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUPTA PUSTAK BHANDAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>GUPTA PUSTAK BHANDAR</h1>
+<p>Book Collection</p>
+</header>
+
+<section class="products" id="productList"></section>
+
+<button class="admin-btn" onclick="openAdmin()">Upload</button>
+
+<button class="multi-btn" onclick="toggleSelectMode()">Select</button>
+
+<button class="delete-btn" onclick="deleteSelected()">Delete Selected</button>
+
+<div class="admin-panel" id="adminPanel">
+
+<h2>Add Book</h2>
+
+<input type="password" id="password" placeholder="Admin Password">
+<input type="text" id="name" placeholder="Book Name">
+<input type="number" id="price" placeholder="Price">
+<input type="file" id="image">
+
+<button onclick="addProduct()">Upload</button>
+<button onclick="closeAdmin()">Close</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
